@@ -34,15 +34,14 @@ I build self-reasoning tools and spatial experiences that anticipate user intent
 
 ### 🚀 Engineered Solutions
 
-#### 🛡️ **DEFENDO-AI** | *Autonomous Security Logic*
-> A sophisticated intelligence layer that aggregates fragmented security data into a single, reasoning-driven assistant. Built with a privacy-first architecture to unify security ecosystems.
+#### 👁️ **OCULI** | *Retinal Care & Diagnostic Intelligence*
+> A specialized MedTech interface designed for proactive ocular health. Leveraging high-precision image processing and computer vision, Oculi analyzes retinal patterns to provide early-stage insights and longitudinal tracking of vision health.
 
-#### 🌊 **W.A.V.E** | *Spatial Persona & Diagnostics*
-> Redefining interaction through `AVFoundation` and gesture intelligence. A pioneering approach to health diagnostics using spatial computing and real-time audio-visual feedback loops.
+#### ⏳ **CHRONOS** | *Dynamic Temporal Logic*
+> A high-performance task management ecosystem built for fluid execution. Moving beyond static lists, Chronos utilizes `SwiftData` and reactive scheduling algorithms to adapt to user velocity, transforming a standard "To-Do" into a data-driven productivity engine.
 
-#### ✨ **Visionova & Chronos** | *Data-Driven Ecosystems*
-> High-performance personal environments utilizing `HealthKit` and `SwiftData`. These apps serve as a benchmark for fluid, native performance in data-heavy mobile environments.
-
+#### 🗣️ **FLUENCIA** | *Neural Language Acquisition*
+> Redefining linguistics by integrating Apple’s on-device foundation models. Fluencia provides real-time, context-aware feedback and semantic analysis, offering a privacy-first approach to mastering complex languages through native machine learning.
 ---
 
 ### ⚡ Technical Proficiencies
