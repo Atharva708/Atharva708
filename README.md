@@ -53,7 +53,8 @@ let buildProfile = { (architect: String) in
         $0.ai         = [.agenticFlows, .langChain, .coreML, .llamaNative]
         $0.frameworks = [.swiftData, .healthKit, .mapKit, .avFoundation, .CreateML, .WidgetKit]
         $0.uiux       = [.SpatialComputing, .HumanInterfaceGuidelines]
-        $0.Backend    = [.Supabase, .Firebase]
+        $0.Backend    = [.Supabase, .Firebase, .Cloudkit]
+        $0.Operating System = [.IOS, .MacOS, .WatchOS, .Android]
     }
 }
 // Result: Optimized for Agentic AI & Spatial Interaction
