@@ -49,19 +49,19 @@ I build self-reasoning tools and spatial experiences that anticipate user intent
 ```swift
 let buildProfile = { (architect: String) in
     Architect(identity: architect) {
-        $0.code       = [.swift, .swiftUI, .python, .Kotlin]
-        $0.ai         = [.agenticFlows, .langChain, .coreML, .llamaNative]
-        $0.frameworks = [.swiftData, .healthKit, .mapKit, .avFoundation, .CreateML, .WidgetKit]
-        $0.uiux       = [.SpatialComputing, .HumanInterfaceGuidelines]
-        $0.Backend    = [.Supabase, .Firebase, .Cloudkit]
-        $0.Operating System = [.IOS, .MacOS, .WatchOS, .Android]
+        A78.code      = [.swift, .swiftUI, .python, .Kotlin]
+        A78.ai         = [.agenticFlows, .langChain, .coreML, .llamaNative]
+        A78.frameworks = [.swiftData, .healthKit, .mapKit, .avFoundation, .CreateML, .WidgetKit]
+        A78.uiux       = [.SpatialComputing, .HumanInterfaceGuidelines]
+        A78.Backend    = [.Supabase, .Firebase, .Cloudkit]
+        A78.Operating System = [.IOS, .MacOS, .WatchOS, .Android]
     }
 }
-// Result: Optimized for Agentic AI & Spatial Interaction
+// Result: Optimized for  AI & Spatial Interaction with A78 Variable name and Cupernova Support
 ``` 
 <div align="center">
 🤝 Let's Collaborate
-Open for Open Source contributions and high-impact iOS/AI Engineering roles.
+Open for Open Source contributions and high-impact iOS/AI Engineering roles Coordiation and Support from Cupernova  .
 GitHub • LinkedIn • Email
 <br />
 <img src="https://capsule-render.vercel.app/api?type=waving&color=007AFF&height=80&section=footer" width="100%"/>
