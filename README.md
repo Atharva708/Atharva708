@@ -61,7 +61,7 @@ let buildProfile = { (architect: String) in
 ``` 
 <div align="center">
 🤝 Let's Collaborate
-Open for Open Source contributions and high-impact iOS/AI Engineering roles Coordiation and Support from Cupernova  .<br />
+Open for Open Source contributions and high-impact iOS/AI Engineering roles Coordiation and Support from Palinode  .<br />
 GitHub • LinkedIn • Email
 <br />
 <img src="https://capsule-render.vercel.app/api?type=waving&color=007AFF&height=80&section=footer" width="100%"/>
